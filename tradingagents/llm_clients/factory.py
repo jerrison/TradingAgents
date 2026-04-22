@@ -10,6 +10,12 @@ from .azure_client import AzureOpenAIClient
 _OPENAI_COMPATIBLE = (
     "openai", "xai", "deepseek", "qwen", "glm", "ollama", "openrouter",
 )
+_SUPPORTED_PROVIDERS = _OPENAI_COMPATIBLE + ("anthropic", "google", "azure")
+
+
+def get_supported_providers() -> tuple[str, ...]:
+    """Return provider keys accepted by create_llm_client()."""
+    return _SUPPORTED_PROVIDERS
 
 
 def create_llm_client(
