@@ -179,6 +179,62 @@ An interface will appear showing results as they load, letting you track the age
   <img src="assets/cli/cli_transaction.png" width="100%" style="display: inline-block; margin: 0 2%;">
 </p>
 
+### Batch Report Automation
+
+Generate standalone markdown reports non-interactively:
+
+```bash
+tradingagents batch-report
+python scripts/generate_reports.py
+```
+
+Default batch runs use:
+
+- tickers: `GOOGL`, `META`, `AMZN`, `AAPL`, `NFLX`
+- analysis date: local today
+- output language: `English`
+- analysts: `market`, `social`, `news`, `fundamentals`
+- research depth: `deep`
+- provider: `openai`
+- quick-thinking model: `gpt-5.4`
+- deep-thinking model: `gpt-5.4`
+- reasoning effort: `high`
+
+Use repeated `--ticker` and `--analyst` flags to override the defaults:
+
+```bash
+tradingagents batch-report \
+  --ticker NVDA \
+  --ticker MSFT \
+  --analysis-date 2026-04-21 \
+  --analyst market \
+  --analyst news \
+  --research-depth medium \
+  --llm-provider openai \
+  --quick-think-llm gpt-5.4-mini \
+  --deep-think-llm gpt-5.4 \
+  --reasoning-effort high \
+  --output-dir reports
+```
+
+Each run creates one timestamped folder:
+
+```text
+reports/<YYYYMMDD_HHMMSS>/
+```
+
+Inside that folder, TradingAgents writes one standalone markdown file per ticker:
+
+```text
+reports/<YYYYMMDD_HHMMSS>/GOOGL.md
+reports/<YYYYMMDD_HHMMSS>/META.md
+...
+```
+
+Ticker analyses run in parallel by default. If the provider rate-limits some attempts, the batch retries those tickers with exponential backoff and jitter, temporarily reduces concurrency, and ramps back up after successful recoveries.
+
+If one ticker fails terminally, the batch continues with the remaining tickers. The process exits non-zero when any ticker fails, so the command remains automation-friendly.
+
 ## TradingAgents Package
 
 ### Implementation Details

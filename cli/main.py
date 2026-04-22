@@ -1,35 +1,52 @@
-from typing import Optional
 import datetime
-import typer
-from pathlib import Path
+import time
+from collections import deque
 from functools import wraps
-from rich.console import Console
+from pathlib import Path
+from typing import List, Optional
+
+import typer
 from dotenv import load_dotenv
+from rich import box
+from rich.align import Align
+from rich.console import Console
+from rich.layout import Layout
+from rich.live import Live
+from rich.markdown import Markdown
+from rich.panel import Panel
+from rich.rule import Rule
+from rich.spinner import Spinner
+from rich.table import Table
+from rich.text import Text
+
+from cli.announcements import display_announcements, fetch_announcements
+from cli.stats_handler import StatsCallbackHandler
+from cli.utils import (
+    ask_anthropic_effort,
+    ask_gemini_thinking_config,
+    ask_openai_reasoning_effort,
+    ask_output_language,
+    select_analysts,
+    select_deep_thinking_agent,
+    select_llm_provider,
+    select_research_depth,
+    select_shallow_thinking_agent,
+)
+from tradingagents.batch_reports import (
+    DEFAULT_DEEP_THINK_LLM,
+    DEFAULT_LLM_PROVIDER,
+    DEFAULT_OUTPUT_LANGUAGE,
+    DEFAULT_OUTPUT_ROOT,
+    DEFAULT_QUICK_THINK_LLM,
+    DEFAULT_RESEARCH_DEPTH,
+    execute_batch_report_job,
+)
+from tradingagents.default_config import DEFAULT_CONFIG
+from tradingagents.graph.trading_graph import TradingAgentsGraph
 
 # Load environment variables
 load_dotenv()
 load_dotenv(".env.enterprise", override=False)
-from rich.panel import Panel
-from rich.spinner import Spinner
-from rich.live import Live
-from rich.columns import Columns
-from rich.markdown import Markdown
-from rich.layout import Layout
-from rich.text import Text
-from rich.table import Table
-from collections import deque
-import time
-from rich.tree import Tree
-from rich import box
-from rich.align import Align
-from rich.rule import Rule
-
-from tradingagents.graph.trading_graph import TradingAgentsGraph
-from tradingagents.default_config import DEFAULT_CONFIG
-from cli.models import AnalystType
-from cli.utils import *
-from cli.announcements import fetch_announcements, display_announcements
-from cli.stats_handler import StatsCallbackHandler
 
 console = Console()
 
@@ -1016,7 +1033,7 @@ def run_analysis():
     # Now start the display layout
     layout = create_layout()
 
-    with Live(layout, refresh_per_second=4) as live:
+    with Live(layout, refresh_per_second=4):
         # Initial display
         update_display(layout, stats_handler=stats_handler, start_time=start_time)
 
@@ -1153,7 +1170,6 @@ def run_analysis():
 
         # Get final state and decision
         final_state = trace[-1]
-        decision = graph.process_signal(final_state["final_trade_decision"])
 
         # Update all agent statuses to completed
         for agent in message_buffer.agent_status:
@@ -1199,6 +1215,81 @@ def run_analysis():
 @app.command()
 def analyze():
     run_analysis()
+
+
+@app.command(name="batch-report")
+def batch_report(
+    ticker: Optional[List[str]] = typer.Option(
+        None,
+        "--ticker",
+        help="Repeat to analyze multiple tickers. Comma-separated values are also supported.",
+    ),
+    analysis_date: Optional[str] = typer.Option(
+        None,
+        "--analysis-date",
+        help="Analysis date in YYYY-MM-DD format. Defaults to local today.",
+    ),
+    output_language: str = typer.Option(
+        DEFAULT_OUTPUT_LANGUAGE,
+        "--output-language",
+        help="Output language for analyst reports and final decision.",
+    ),
+    analyst: Optional[List[str]] = typer.Option(
+        None,
+        "--analyst",
+        help="Repeat to select analysts. Comma-separated values are also supported.",
+    ),
+    research_depth: str = typer.Option(
+        DEFAULT_RESEARCH_DEPTH,
+        "--research-depth",
+        help="Research depth: shallow, medium, or deep.",
+    ),
+    llm_provider: str = typer.Option(
+        DEFAULT_LLM_PROVIDER,
+        "--llm-provider",
+        help="LLM provider for the batch run.",
+    ),
+    quick_think_llm: str = typer.Option(
+        DEFAULT_QUICK_THINK_LLM,
+        "--quick-think-llm",
+        help="Model for quick-thinking tasks.",
+    ),
+    deep_think_llm: str = typer.Option(
+        DEFAULT_DEEP_THINK_LLM,
+        "--deep-think-llm",
+        help="Model for deep-thinking tasks.",
+    ),
+    reasoning_effort: Optional[str] = typer.Option(
+        None,
+        "--reasoning-effort",
+        help="OpenAI reasoning effort: low, medium, or high.",
+    ),
+    output_dir: Path = typer.Option(
+        DEFAULT_OUTPUT_ROOT,
+        "--output-dir",
+        help="Directory where timestamped batch report folders should be created.",
+    ),
+):
+    try:
+        result = execute_batch_report_job(
+            tickers=ticker,
+            analysis_date=analysis_date,
+            output_language=output_language,
+            analysts=analyst,
+            research_depth=research_depth,
+            llm_provider=llm_provider,
+            quick_think_llm=quick_think_llm,
+            deep_think_llm=deep_think_llm,
+            reasoning_effort=reasoning_effort,
+            output_dir=output_dir,
+            printer=lambda message: console.print(message, markup=False),
+        )
+    except ValueError as exc:
+        console.print(f"[red]Error:[/red] {exc}")
+        raise typer.Exit(code=1)
+
+    if result.has_failures:
+        raise typer.Exit(code=1)
 
 
 if __name__ == "__main__":
