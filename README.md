@@ -196,8 +196,8 @@ Default batch runs use:
 - analysts: `market`, `social`, `news`, `fundamentals`
 - research depth: `deep`
 - provider: `openai`
-- quick-thinking model: `gpt-5.4`
-- deep-thinking model: `gpt-5.4`
+- quick-thinking model: `gpt-5.5`
+- deep-thinking model: `gpt-5.5`
 - reasoning effort: `high`
 
 Use repeated `--ticker` and `--analyst` flags to override the defaults:
@@ -211,8 +211,8 @@ tradingagents batch-report \
   --analyst news \
   --research-depth medium \
   --llm-provider openai \
-  --quick-think-llm gpt-5.4-mini \
-  --deep-think-llm gpt-5.4 \
+  --quick-think-llm gpt-5.5 \
+  --deep-think-llm gpt-5.5 \
   --reasoning-effort high \
   --output-dir reports
 ```
@@ -264,8 +264,8 @@ from tradingagents.default_config import DEFAULT_CONFIG
 
 config = DEFAULT_CONFIG.copy()
 config["llm_provider"] = "openai"        # openai, google, anthropic, xai, openrouter, ollama
-config["deep_think_llm"] = "gpt-5.4"     # Model for complex reasoning
-config["quick_think_llm"] = "gpt-5.4-mini" # Model for quick tasks
+config["deep_think_llm"] = "gpt-5.5"     # Model for complex reasoning
+config["quick_think_llm"] = "gpt-5.5"    # Model for quick tasks
 config["max_debate_rounds"] = 2
 
 ta = TradingAgentsGraph(debug=True, config=config)
