@@ -162,7 +162,7 @@ Price can ride the upper band in a strong trend, and **POET** has been doing tha
 - **10.44**: **vwma**
 - **10.25**: **close_10_ema**
 
-If **POET** closes back below the **12.6–12.8** area on heavy volume, I would read that as an early warning of exhaustion.  
+If **POET** closes back below the **12.6–12.8** area on heavy volume, I would read that as an early warning of exhaustion.
 If it loses the **10.25–10.44** area decisively, odds rise that the current move was at least a short-term climax.
 
 ### Trading plan by style
@@ -204,8 +204,8 @@ So my conclusion is:
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
 ## POET Weekly Sentiment and News Report
-**Company:** POET  
-**Period reviewed:** 2026-04-20 to 2026-04-26  
+**Company:** POET
+**Period reviewed:** 2026-04-20 to 2026-04-26
 **Focus:** recent company news, public/retail sentiment, day-by-day tone, and implications for traders/investors
 
 ## Executive summary
@@ -639,20 +639,20 @@ I would classify POET as a **fundamentally improving but tactically overheated**
 ### News Analyst
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
-## POET weekly trading and macro report  
-**Period:** 2026-04-19 to 2026-04-26  
+## POET weekly trading and macro report
+**Period:** 2026-04-19 to 2026-04-26
 **Instrument:** **POET**
 
 ### Executive view
 The past week was dominated by a **risk-on AI/semiconductor trade**, and **POET** became one of the clearest high-beta beneficiaries. The stock appears to have been re-rated higher on three overlapping narratives:
 
-1. **Commercial validation is improving**  
+1. **Commercial validation is improving**
    Media reports say **POET** received orders from **Marvell**, with investors also watching for responses from two additional large prospective customers.
 
-2. **A prior governance/tax overhang eased**  
+2. **A prior governance/tax overhang eased**
    **POET** addressed concerns around PFIC status and outlined a planned U.S. headquarters shift, which reduced one key non-product risk.
 
-3. **The AI infrastructure theme remains hot globally**  
+3. **The AI infrastructure theme remains hot globally**
    Broader semiconductor sentiment stayed strong, with positive attention around **Marvell**, **Broadcom**, and AI-custom-chip demand.
 
 That said, the stock’s move has become **parabolic**. Multiple reports describe **POET** as up roughly **100%+ in a week**, and commentary from market personalities was notably cautious about chasing it after such a sharp re-pricing. The core fundamental story improved, but the **near-term risk/reward looks less attractive after the squeeze-like move**.
@@ -816,7 +816,7 @@ That combination usually supports a **HOLD**, not an aggressive fresh **BUY**, u
 For **POET** to keep re-rating higher on fundamentals rather than hype, traders should watch for:
 
 1. **Confirmation of the Marvell relationship/order scope**
-2. **Announcement of additional customers**  
+2. **Announcement of additional customers**
    Reports mentioned the market is waiting on responses from two more large prospects.
 3. **Evidence of production ramp**
 4. **Revenue guidance or backlog visibility**
@@ -860,7 +860,7 @@ The weekly news flow was genuinely constructive for **POET**. The story improved
 - stronger financing support,
 - and a favorable AI-infrastructure backdrop.
 
-But after such a dramatic move, the question is no longer “is the story better?”  
+But after such a dramatic move, the question is no longer “is the story better?”
 It is “**how much of that improvement is already in the price?**”
 
 My view: **POET** has moved from speculative curiosity toward credible AI-optics contender, but the stock has also become **crowded and vulnerable to sharp retracement**. That makes **HOLD** the most balanced stance here.
@@ -914,9 +914,9 @@ Bottom line: **POET is financially much safer than it used to be, but not fundam
 
 ## 2. Company profile and market snapshot
 
-**POET** = **POET Technologies Inc.**  
-- **Sector:** Technology  
-- **Industry:** Semiconductors  
+**POET** = **POET Technologies Inc.**
+- **Sector:** Technology
+- **Industry:** Semiconductors
 
 ### Market-based metrics
 - **Market cap:** **$2,305,938,944**
@@ -1189,7 +1189,7 @@ For traders, this means:
 But those are **future catalysts**, not current financial proof.
 
 ### For fundamentally driven traders
-The current numbers do **not** justify an aggressive long thesis on present fundamentals alone.  
+The current numbers do **not** justify an aggressive long thesis on present fundamentals alone.
 The stock looks more like a **high-expectation semiconductor development play** than a proven operating business.
 
 ### What to monitor next
@@ -1492,7 +1492,7 @@ That is a much stronger setup than most speculative semiconductor names ever get
 
 **I’m bullish on investing in POET, but intelligently.**
 
-Not because trailing fundamentals are already great — they aren’t.  
+Not because trailing fundamentals are already great — they aren’t.
 Because the company is crossing the line from **speculative concept** to **commercially credible platform**, and the market is pricing that transition.
 
 ### Best bull stance:
@@ -1507,8 +1507,8 @@ Because the company is crossing the line from **speculative concept** to **comme
 
 So yes, I’ll be direct:
 
-**The stock may be tactically overheated, but the bull thesis is real.**  
-If the debate is “should POET be owned at all?” my answer is **yes**.  
+**The stock may be tactically overheated, but the bull thesis is real.**
+If the debate is “should POET be owned at all?” my answer is **yes**.
 If the debate is “should someone chase after a 100%+ weekly run?” my answer is **be selective**.
 
 That’s not a weak bull case. That’s the right one.
@@ -1516,10 +1516,10 @@ Bull Analyst: I think we actually agree on most of the facts, and that’s exact
 
 Where we disagree is on **what those facts mean**.
 
-You’re saying: “POET is better, but the stock already priced too much.”  
+You’re saying: “POET is better, but the stock already priced too much.”
 I’m saying: **the company just crossed the threshold where the market is rationally willing to price future success**, and that’s precisely when you want exposure in a high-upside deep-tech name.
 
-Not reckless exposure.  
+Not reckless exposure.
 But exposure.
 
 ## Let me take your points head-on
@@ -1549,10 +1549,10 @@ And honestly, that’s how these names work.
 
 If you wait for several clean quarters of multi-million-dollar revenue, obvious receivables growth, backlog detail, and repeat customers, you may get more certainty — but you almost never get the same stock price.
 
-That’s the lesson I’ve learned the hard way in similar situations:  
+That’s the lesson I’ve learned the hard way in similar situations:
 **the market rerates the possibility before it reports the proof.**
 
-So yes, valuation is rich.  
+So yes, valuation is rich.
 But rich does not equal wrong when the company is transitioning from concept to commercial relevance.
 
 ---
@@ -1583,13 +1583,13 @@ At roughly **$31.09M** of 2025 operating cash burn, POET has a very long runway.
 
 That matters because it changes the central risk from:
 
-- “Can they survive?”  
+- “Can they survive?”
 to
 - **“Can they execute?”**
 
 And in emerging semiconductor/photonics stories, that is a huge upgrade.
 
-You say survival isn’t the same as shareholder return. True.  
+You say survival isn’t the same as shareholder return. True.
 But survival is a prerequisite for shareholder return.
 
 And more importantly, reducing financing risk lowers the odds of **near-term forced dilution**, which is exactly what equity markets reward.
@@ -1608,10 +1608,10 @@ For a small-cap company like POET, the market doesn’t need instant large-scale
 
 That’s why the Marvell angle matters so much.
 
-Not because one order magically solves everything.  
+Not because one order magically solves everything.
 Because it changes the conversation from:
 
-- “Is this real at all?”  
+- “Is this real at all?”
 to
 - **“How big can this become?”**
 
@@ -1623,7 +1623,7 @@ And there’s more:
 - the market is watching for **additional customer wins**
 - the broader AI semiconductor trade is expanding into **networking, interconnects, photonics, and optical infrastructure**
 
-So no, Marvell does not prove scaled recurring revenue.  
+So no, Marvell does not prove scaled recurring revenue.
 But it does prove that POET is no longer just selling a slide deck.
 
 And on the receivables point — yes, **receivables of $208.9K** show the business is still early. But that is exactly what you’d expect at this phase. In deep-tech hardware, the balance sheet usually lags the commercial narrative because qualification, design cycles, and NRE work show up before big recurring volumes do.
@@ -1636,7 +1636,7 @@ If you insist on waiting for the balance sheet to scream “commercial scale,”
 
 I think this is one of the bear case’s weakest objections.
 
-You’re right that PFIC cleanup and a U.S. HQ move are not product moats.  
+You’re right that PFIC cleanup and a U.S. HQ move are not product moats.
 But they **don’t have to be**.
 
 For a capital-needing, early-stage tech company, improved investability is a competitive advantage.
@@ -1681,21 +1681,21 @@ Technically, POET is stretched:
 - **ATR:** **1.24**
 - **Bollinger upper band:** **13.09**
 
-Yes, it’s extended.  
-Yes, it can pull back hard.  
+Yes, it’s extended.
+Yes, it can pull back hard.
 Yes, a move to **12.77** or even **10.44–10.25** is completely plausible.
 
 But that does **not** equal “bad investment.”
 
 It means **bad chase point**.
 
-And this is a lesson I’ve learned from past mistakes:  
+And this is a lesson I’ve learned from past mistakes:
 I’ve been wrong both ways before.
 
 - I’ve missed major reratings by dismissing them because “the chart is too hot.”
 - I’ve also hurt myself by chasing parabolic candles without respecting volatility.
 
-The right lesson is not “avoid the stock.”  
+The right lesson is not “avoid the stock.”
 It’s **separate thesis from entry**.
 
 And the technicals actually reinforce the bull thesis structurally:
@@ -1707,7 +1707,7 @@ And the technicals actually reinforce the bull thesis structurally:
 
 That’s exactly what a real rerating looks like.
 
-So yes, I would not tell someone to smash a full position into a stock up **170%** from April 1.  
+So yes, I would not tell someone to smash a full position into a stock up **170%** from April 1.
 I would tell them to **build exposure intelligently**, because the trend and narrative both improved materially.
 
 ---
@@ -1726,7 +1726,7 @@ But the sequence here matters:
 4. **AI optics momentum accelerated**
 5. **then** FOMO showed up
 
-That is not the same thing as “meme first, facts later.”  
+That is not the same thing as “meme first, facts later.”
 It was **facts first, speculation layered on top**.
 
 And that’s important because it means the rally has a fundamental spine.
@@ -1735,7 +1735,7 @@ Even the cautious reports effectively admit this. They all landed on **HOLD**, n
 
 That’s actually bullish evidence.
 
-If the cautious read after all this were “the news is fake, sell immediately,” I’d worry.  
+If the cautious read after all this were “the news is fake, sell immediately,” I’d worry.
 Instead, the read is: **good story, overheated stock.**
 
 That’s not a bear verdict. That’s a tactical warning inside a constructive thesis.
@@ -1763,7 +1763,7 @@ Remember, POET does **not** need to dominate the entire optical/interconnect mar
 
 That’s the asymmetry.
 
-In a huge AI infrastructure buildout, you don’t need 50% share.  
+In a huge AI infrastructure buildout, you don’t need 50% share.
 You need **credible participation**.
 
 And right now, participation looks a lot more plausible than it did a week ago.
@@ -1813,7 +1813,7 @@ But I’d do it in tranches:
 ### For existing holders
 I would **stay long the core**.
 
-Could you trim a little after a 100%+ week? Sure.  
+Could you trim a little after a 100%+ week? Sure.
 But I would not abandon a stock that just got:
 
 - customer validation
@@ -1838,8 +1838,8 @@ I disagree.
 
 That’s what turns a science project into an investable platform story.
 
-Is the stock extended? Absolutely.  
-Is the valuation demanding? Yes.  
+Is the stock extended? Absolutely.
+Is the valuation demanding? Yes.
 Is execution still required? Of course.
 
 But those are reasons to **size intelligently**, not reasons to dismiss the opportunity.
@@ -1852,13 +1852,13 @@ But those are reasons to **size intelligently**, not reasons to dismiss the oppo
 
 So yes — I’m bullish on investing in POET.
 
-Not because it’s cheap.  
+Not because it’s cheap.
 Because it’s **crossing into credibility**, and that is often where the biggest returns begin.
 Bull Analyst: Bear, your best point is about **entry risk**, not about whether POET is worth owning.
 
 And that distinction is the whole debate.
 
-You’re arguing, “good story, bad stock.”  
+You’re arguing, “good story, bad stock.”
 I’m arguing, **“good story, good stock, imperfect entry.”**
 
 That’s very different.
@@ -1913,13 +1913,13 @@ So when you say the valuation is discounting too much, I’d counter that you’
 
 And the evidence that this transition is starting is real:
 
-- **2025 quarterly revenue:**  
+- **2025 quarterly revenue:**
   **$166.8K -> $268.5K -> $298.4K -> $341.2K**
 - **2025 full-year revenue:** **$1.07M**, up from **$41.4K** in 2024
 - reports of **orders from Marvell**
 - the market watching **additional prospective customers**
 
-No, that does not prove scale.  
+No, that does not prove scale.
 But it absolutely proves the trajectory is changing.
 
 And for early-stage semiconductor stories, the stock moves on **trajectory** long before it moves on clean reported scale.
@@ -1951,7 +1951,7 @@ At roughly **$31.09M** of 2025 operating cash burn, the company has a substantia
 
 That changes investor math.
 
-The old question was: **“Can they survive long enough to matter?”**  
+The old question was: **“Can they survive long enough to matter?”**
 The new question is: **“Can they execute now that survival is no longer the main issue?”**
 
 That shift alone justifies a rerating.
@@ -1984,10 +1984,10 @@ But you’re underestimating what it *does* mean.
 
 For a company like POET, early commercial proof happens in stages:
 
-1. technical credibility  
-2. customer engagement  
-3. initial orders / qualification / design activity  
-4. broader customer adoption  
+1. technical credibility
+2. customer engagement
+3. initial orders / qualification / design activity
+4. broader customer adoption
 5. scale revenue
 
 The market doesn’t wait for stage 5 to price stage 3.
@@ -2029,7 +2029,7 @@ That’s not fluff. That is structural improvement.
 
 And in a business still scaling, the ability to access capital and attract ownership is part of the competitive equation. Especially when the company is trying to bridge R&D into commercialization.
 
-So no, it’s not a moat by itself.  
+So no, it’s not a moat by itself.
 But it is a meaningful reason the stock deserves to trade differently now than it did before.
 
 ## 6) Technically, the stock is extended — but the setup is still bullish
@@ -2066,7 +2066,7 @@ POET has:
 - rising momentum
 - strongest close in the dataset
 
-So the technical read is not “sell because overbought.”  
+So the technical read is not “sell because overbought.”
 It’s **“bullish trend, poor chase point.”**
 
 Those are not the same thing.
@@ -2089,7 +2089,7 @@ All the outside summaries landed at **HOLD**.
 
 But why?
 
-Not because the story is weak.  
+Not because the story is weak.
 Because the **story improved and the stock got hot**.
 
 That’s important.
@@ -2104,7 +2104,7 @@ The reports consistently say:
 
 That is a tactical caution, not a thesis rejection.
 
-If the bear case were really dominant, those reports would be saying **SELL**.  
+If the bear case were really dominant, those reports would be saying **SELL**.
 They aren’t.
 
 They’re saying:
@@ -2182,7 +2182,7 @@ Preferred tactics:
 ### For existing holders
 I would **hold the core**.
 
-Could you trim a little after a 100%+ week? Sure.  
+Could you trim a little after a 100%+ week? Sure.
 But I would not exit a stock that just got:
 - balance-sheet de-risking,
 - commercial validation,
@@ -2216,7 +2216,7 @@ So my bull conclusion is:
 
 So yes — I’m bullish on investing in POET.
 
-Not because it’s cheap.  
+Not because it’s cheap.
 Because it’s becoming **credible**, and in small-cap deep tech, that’s often when the biggest upside begins.
 Bull Analyst: Bear, I think your last line actually proves my point:
 
@@ -2224,7 +2224,7 @@ Bull Analyst: Bear, I think your last line actually proves my point:
 
 Exactly. The question is whether the market is mispricing **new information** or just hallucinating. And I think the evidence says this move is grounded in a real change in the company’s probability of success.
 
-You keep saying the stock is priced for scale. I think that’s too aggressive.  
+You keep saying the stock is priced for scale. I think that’s too aggressive.
 What it’s really priced for is a **much higher probability of commercialization** than the market gave it a month ago.
 
 That’s a big distinction.
@@ -2282,7 +2282,7 @@ That matters because the old POET traded with a heavy discount for:
 - financing skepticism,
 - and “show me it’s real” disbelief.
 
-The stock didn’t just go up because people got excited.  
+The stock didn’t just go up because people got excited.
 It went up because the market stopped pricing POET as a fragile concept story.
 
 And honestly, that rerating is rational.
@@ -2332,11 +2332,11 @@ But in this stage of the lifecycle, it’s one of the most important proof point
 
 Because for a company like POET, the sequence is:
 
-1. technical promise  
-2. customer engagement  
-3. initial orders / qualification  
-4. broader adoption  
-5. scaled recurring revenue  
+1. technical promise
+2. customer engagement
+3. initial orders / qualification
+4. broader adoption
+5. scaled recurring revenue
 
 The market does **not** wait until step 5.
 
@@ -2357,7 +2357,7 @@ And the broader backdrop helps too. This isn’t random AI hype. The market is a
 
 That’s exactly the lane POET needs.
 
-So yes, order economics still need to be proven.  
+So yes, order economics still need to be proven.
 But the bear mistake is treating “not fully quantified yet” as “not investable.”
 
 Those are not the same thing.
@@ -2419,12 +2419,12 @@ They say:
 - existing holders can stay involved
 - new money should be selective
 
-That is not a bearish verdict.  
+That is not a bearish verdict.
 That is a **bullish thesis with tactical caution**.
 
 And that’s basically my position.
 
-If the real conclusion were “this is all nonsense,” the call would be **SELL**.  
+If the real conclusion were “this is all nonsense,” the call would be **SELL**.
 It isn’t.
 
 ## 7) Competitive advantage at this stage is about relevance, not maturity
@@ -2504,7 +2504,7 @@ You’re right about three things:
 
 But you’re wrong on the conclusion.
 
-Because the real investing question isn’t “does POET already look mature?”  
+Because the real investing question isn’t “does POET already look mature?”
 It’s:
 
 **Has POET improved enough — in commercial credibility, balance-sheet strength, and investability — that the market is rational to value it very differently than it did a month ago?**
@@ -2531,10 +2531,10 @@ That matters because the old stock price reflected real discounts:
 - financing skepticism
 - doubt that commercialization would ever become tangible
 
-When those discounts come out **at the same time**, you don’t get a 20% adjustment.  
+When those discounts come out **at the same time**, you don’t get a 20% adjustment.
 You get a **repricing**.
 
-So yes, going from **5.60 on 2026-04-01 to 15.10 on 2026-04-24** is dramatic.  
+So yes, going from **5.60 on 2026-04-01 to 15.10 on 2026-04-24** is dramatic.
 But dramatic doesn’t mean irrational if the starting price was discounting the wrong risk profile.
 
 ---
@@ -2550,7 +2550,7 @@ And the evidence for that is real:
 ### Revenue is small, but the direction changed fast
 - **2024 revenue:** **$41.4K**
 - **2025 revenue:** **$1.07M**
-- 2025 quarterly revenue:  
+- 2025 quarterly revenue:
   **$166.8K -> $268.5K -> $298.4K -> $341.2K**
 
 Yes, the base is tiny. But that’s precisely the point.
@@ -2584,10 +2584,10 @@ But in this stage of the lifecycle, **it doesn’t need to be**.
 
 For a company like POET, the sequence is:
 
-1. technical relevance  
-2. customer engagement  
-3. initial orders / qualification / design activity  
-4. broader customer adoption  
+1. technical relevance
+2. customer engagement
+3. initial orders / qualification / design activity
+4. broader customer adoption
 5. volume scale
 
 Markets do **not** wait for step 5 to price step 3.
@@ -2599,12 +2599,12 @@ If reports of **orders from Marvell** are directionally right, that tells invest
 - the story has moved beyond lab-only promise
 - additional customer conversations have more weight now
 
-Is order size still unclear? Yes.  
+Is order size still unclear? Yes.
 Are margins and recurrence still open questions? Also yes.
 
 But the first real logo is often the hardest one. In small-cap hardware, that first credible commercial anchor can change how the whole market values probability.
 
-You’re looking for revenue proof.  
+You’re looking for revenue proof.
 The market is reacting to **probability proof**.
 
 That’s exactly what it should do at this stage.
@@ -2624,7 +2624,7 @@ POET now has:
 
 That’s a huge transformation.
 
-You’re right that cash does not prove demand.  
+You’re right that cash does not prove demand.
 But in deep-tech semis/photonics, capital is not incidental — it’s survival fuel through long design cycles and ramp periods.
 
 A lot of promising companies fail because they run out of time before they win scale.
@@ -2675,7 +2675,7 @@ PFIC clarification and a U.S. HQ plan reduce shareholder friction and broaden th
 
 That combination is enough for a compelling early-stage bull case.
 
-No, it’s not “dominant market position” yet.  
+No, it’s not “dominant market position” yet.
 But it is **much better positioned** than the bear case suggests.
 
 ---
@@ -2702,12 +2702,12 @@ That is absolutely a stretched setup.
 But here’s what you’re leaving out: the *quality* of the move is excellent.
 
 - **Price > 10 EMA > 50 SMA > 200 SMA**
-- volume exploded from a prior **7M–10M** norm to  
+- volume exploded from a prior **7M–10M** norm to
   **45.1M, 59.1M, 84.2M, 45.8M, 77.6M**
 - MACD accelerated sharply
 - the stock closed at the **strongest close in the dataset**
 
-That’s not a weak bounce.  
+That’s not a weak bounce.
 That’s a **volume-backed price-discovery breakout**.
 
 So yes, I fully accept:
@@ -2743,12 +2743,12 @@ Instead, they say:
 - existing holders can stay involved
 - new money should avoid emotional chasing
 
-That is not bearish on the business.  
+That is not bearish on the business.
 That is **bullish on the thesis, cautious on the timing**.
 
 And that’s basically my position.
 
-For a trader, HOLD means don’t chase.  
+For a trader, HOLD means don’t chase.
 For an investor, it means the company is worth owning, just not recklessly.
 
 ---
@@ -2758,7 +2758,7 @@ For an investor, it means the company is worth owning, just not recklessly.
 I’ve made both mistakes before.
 
 ### Mistake 1: dismissing tiny-revenue names too early
-I’ve looked at companies with microscopic sales and said, “call me when the numbers matter.”  
+I’ve looked at companies with microscopic sales and said, “call me when the numbers matter.”
 That’s how you miss the biggest reratings.
 
 ### Mistake 2: chasing parabolic candles because the thesis is exciting
@@ -2812,7 +2812,7 @@ as reasons to avoid the stock entirely.
 
 I think that’s too rigid.
 
-In a name like POET, the biggest returns usually begin when the market moves from  
+In a name like POET, the biggest returns usually begin when the market moves from
 **“maybe real someday”** to **“commercially credible enough to underwrite.”**
 
 That transition is happening now.
@@ -2845,8 +2845,8 @@ I’m arguing something more important:
 
 That makes it investable.
 
-Not blindly.  
-Not full-size.  
+Not blindly.
+Not full-size.
 Not without volatility.
 
 But yes — as a **high-risk, high-upside AI optics commercialization play**, I think the bull case is stronger than the bear case.
@@ -2899,7 +2899,7 @@ If revenue goes to:
 
 So when bulls say, “Don’t use backward-looking numbers,” my answer is: **even aggressive forward scenarios still require massive execution to make today’s price sensible**.
 
-You’re not buying an inflection cheaply.  
+You’re not buying an inflection cheaply.
 You’re paying up **far in advance** for it.
 
 ---
@@ -2934,7 +2934,7 @@ So yes, the company has more runway. But shareholders already paid for that runw
 
 Worse, operating losses have been **getting worse**, not better.
 
-That’s the key distinction: the balance sheet says **they can keep trying**.  
+That’s the key distinction: the balance sheet says **they can keep trying**.
 It does **not** say they’ve solved commercialization.
 
 And even after subtracting the cash, enterprise value is still roughly **$2.0B**. That’s still absurd relative to current revenue.
@@ -2970,7 +2970,7 @@ So yes, the Marvell link is better than nothing. It may even be genuinely import
 
 But bulls are treating **logo validation** as if it’s the same as **revenue validation**. It isn’t.
 
-A recognizable customer name can help sentiment.  
+A recognizable customer name can help sentiment.
 It does not automatically mean a scalable, profitable supplier relationship.
 
 And there’s another issue: if Marvell really is important, that also highlights **customer bargaining power risk**. POET is the tiny company here. Large customers dictate terms.
@@ -3003,7 +3003,7 @@ So yes, a discount can come out of the stock once. And it clearly did.
 
 But after that, the company has to **earn** the next leg with numbers.
 
-Right now, the stock has already enjoyed the rerating.  
+Right now, the stock has already enjoyed the rerating.
 Now it faces the hard part: **delivery**.
 
 ---
@@ -3043,7 +3043,7 @@ That’s the air pocket.
 
 The technical report even notes a useful warning from history: when POET’s RSI pushed above **81** during the **October 2025 spike**, it was followed by a **violent retracement**.
 
-So when bulls say, “Don’t confuse strong with low risk,” I agree.  
+So when bulls say, “Don’t confuse strong with low risk,” I agree.
 And that’s exactly why I don’t want to invest here.
 
 ---
@@ -3068,7 +3068,7 @@ The market isn’t missing the positives. The market already **reacted hard** to
 
 And when a stock becomes an **AI adjacency trade**, expectations detach from near-term financial reality very quickly.
 
-That works on the way up.  
+That works on the way up.
 It works even faster on the way down.
 
 ---
@@ -3124,7 +3124,7 @@ But those things do **not** justify paying almost any price for a company that s
 
 In other words: I’ve learned not to confuse **better** with **cheap**, or **less risky** with **attractive**.
 
-POET may be a better company than it was.  
+POET may be a better company than it was.
 That does **not** make it a good investment today.
 
 ---
@@ -3140,10 +3140,10 @@ I’d say it’s the **same early-stage POET**, just with:
 - less structural baggage
 - a much higher stock price
 
-That’s progress.  
+That’s progress.
 But it’s not proof.
 
-The company may be moving from **concept** to **pilot**.  
+The company may be moving from **concept** to **pilot**.
 The stock has moved as if it’s on the road to **scale**.
 
 That mismatch is exactly why I’m bearish on investing here.
@@ -3152,7 +3152,7 @@ That mismatch is exactly why I’m bearish on investing here.
 
 ## Bottom line
 
-Could POET squeeze higher anyway? Of course.  
+Could POET squeeze higher anyway? Of course.
 Momentum names do that all the time.
 
 But as an investment decision, I think the bear case is stronger:
@@ -3172,7 +3172,7 @@ So my stance is simple:
 
 So yes, the company improved.
 
-But as a stock to invest in **today**?  
+But as a stock to invest in **today**?
 I think you’re paying for a best-case future that the numbers still do not support.
 Bear Analyst: Look, I get why this story is exciting. **POET is more credible today than it was a month ago.** I’m not fighting that.
 
@@ -3211,7 +3211,7 @@ So even if commercialization odds improved, the market may have already **overpa
 
 A better company does not automatically mean a better stock **after a 170% move**.
 
-That’s a lesson I’ve learned the hard way in similar setups:  
+That’s a lesson I’ve learned the hard way in similar setups:
 **probability up + price up even more = worse expected return, not better.**
 
 ---
@@ -3243,12 +3243,12 @@ That is not conservative pricing for a company with:
 - no recurring high-volume customer base
 - no demonstrated operating leverage
 
-So when bulls say, “the market is pricing the future,” my answer is:  
+So when bulls say, “the market is pricing the future,” my answer is:
 **yes — and it’s pricing a very rosy future.**
 
 That’s exactly the problem.
 
-This is not a case where the market is cautiously discovering an underfollowed inflection.  
+This is not a case where the market is cautiously discovering an underfollowed inflection.
 This is a case where the market has **already assigned a huge amount of future success** to a company still producing sub-million quarterly revenue.
 
 ---
@@ -3267,7 +3267,7 @@ That absolutely reduces near-term survival risk.
 But let’s be honest about what happened:
 - shares outstanding went from **42.49M (2023)** to **76.51M (2024)** to **132.02M (2025)**
 
-That’s not “some dilution.”  
+That’s not “some dilution.”
 That is **massive dilution**.
 
 And despite that runway, the operating model still looks weak:
@@ -3278,7 +3278,7 @@ And despite that runway, the operating model still looks weak:
 
 Worse, core operating losses have **worsened**, not improved.
 
-So yes, POET now has time.  
+So yes, POET now has time.
 But time is not the same thing as economics.
 
 This is a big lesson from past mistakes: I’ve sometimes given too much credit to companies that “de-risked the balance sheet,” only to realize later that all they really did was **buy more time to remain unprofitable**.
@@ -3322,10 +3322,10 @@ And the current financials still look tiny:
 
 That does **not** look like a business already entering meaningful volume.
 
-So yes, I agree with you that logo validation often comes before revenue validation.  
+So yes, I agree with you that logo validation often comes before revenue validation.
 But here’s my pushback:
 
-**That sequencing matters a lot more when the stock is cheap.**  
+**That sequencing matters a lot more when the stock is cheap.**
 At **$2.31B**, investors are no longer buying a cheap option on possibility. They are paying up for a future that still lacks detail.
 
 And there’s a competitive angle bulls underplay: if Marvell really becomes important, then customer power is a risk too. Large semiconductor/networking customers squeeze smaller suppliers hard. POET is not negotiating from strength here.
@@ -3343,10 +3343,10 @@ They reduced:
 
 Good. But let’s keep scale in mind.
 
-That’s a **discount removal** catalyst.  
+That’s a **discount removal** catalyst.
 It is **not** an earnings engine.
 
-It can justify a rerating once.  
+It can justify a rerating once.
 It cannot, by itself, justify sustaining a **$2.31B** valuation.
 
 After a discount comes out, the company has to prove:
@@ -3358,7 +3358,7 @@ After a discount comes out, the company has to prove:
 
 Right now, those are still assumptions.
 
-So when bulls cite the PFIC/U.S. shift as a reason to own the stock, I hear:  
+So when bulls cite the PFIC/U.S. shift as a reason to own the stock, I hear:
 **“one non-operational problem was reduced.”**
 
 That is not the same as:
@@ -3400,7 +3400,7 @@ That’s your “intelligent accumulation” range? Fine. But that basically con
 
 And history matters: the report notes that when **RSI went above 81 in October 2025**, POET saw a **violent retracement** after.
 
-This stock can absolutely squeeze higher.  
+This stock can absolutely squeeze higher.
 But that does not make it an attractive investment **today**.
 
 ---
@@ -3470,7 +3470,7 @@ What I’ve learned is this:
 
 **Do not confuse a de-risked company with a de-risked stock.**
 
-POET may absolutely be a de-risked company relative to its past.  
+POET may absolutely be a de-risked company relative to its past.
 But after this move, the stock is **not** de-risked. It’s more fragile, because expectations are now so much higher.
 
 That’s the lesson I’d apply here.
@@ -3481,7 +3481,7 @@ That’s the lesson I’d apply here.
 
 So let me answer your bull thesis plainly:
 
-You say POET is “crossing into credibility.”  
+You say POET is “crossing into credibility.”
 I say **the stock is already priced as if credibility will quickly become scale.**
 
 That is too generous.
@@ -3547,7 +3547,7 @@ Even if I get generous:
 - at **$50M revenue**, it’s still richly priced
 - at **$100M revenue**, you’re still paying a premium for a company with no proven margins, no proven recurring scale, and no operating leverage yet
 
-So this is not some subtle underfollowed rerating.  
+So this is not some subtle underfollowed rerating.
 This is a **very aggressive future discounting exercise**.
 
 That’s fine for traders. It’s not fine for disciplined investing.
@@ -3574,12 +3574,12 @@ That’s about **+170% in under a month**.
 
 From **7.26 on 2026-04-17** to **15.10 on 2026-04-24**, it’s about **+108%**.
 
-So the question is not “did the story improve?”  
+So the question is not “did the story improve?”
 The question is: **did the price improve even more than the story?**
 
 I think very clearly, yes.
 
-That’s a lesson I’ve learned the hard way in similar setups:  
+That’s a lesson I’ve learned the hard way in similar setups:
 **probability of success can go up while expected return goes down**, simply because the stock moved too far too fast.
 
 That’s exactly what I think happened here.
@@ -3617,7 +3617,7 @@ And despite all that fresh capital, the underlying business still looks like thi
 
 Worse, **operating losses and burn got worse**, not better.
 
-So yes, POET bought time.  
+So yes, POET bought time.
 But time is not proof of product-market fit, not proof of margins, and not proof of recurring demand.
 
 And one thing bulls understate: the runway math assumes burn stays roughly where it was. But if they actually try to scale commercialization, working capital, SG&A, and ramp costs can rise before revenue catches up. We already saw expenses expand materially in 2025:
@@ -3656,7 +3656,7 @@ And the financials still look tiny:
 
 That does not look like a company already entering meaningful commercial volume.
 
-So when you say Marvell moves the conversation from “is it real?” to “how big can it get?” — fair.  
+So when you say Marvell moves the conversation from “is it real?” to “how big can it get?” — fair.
 But the stock already moved as if the answer to “how big can it get?” is very large.
 
 That’s too much extrapolation for this stage.
@@ -3738,10 +3738,10 @@ So yes, volume was real. But huge volume can confirm breakouts **and** mark crow
 
 The sequence this week was:
 
-1. credibility repair  
-2. strategic cleanup  
-3. Marvell excitement  
-4. AI adjacency  
+1. credibility repair
+2. strategic cleanup
+3. Marvell excitement
+4. AI adjacency
 5. FOMO
 
 That last step matters.
@@ -3750,7 +3750,7 @@ Once a small-cap becomes an **AI optics momentum trade**, the stock can detach f
 
 That seems to be happening.
 
-And here’s the thing I keep coming back to:  
+And here’s the thing I keep coming back to:
 **all the independent reports landed on HOLD, not BUY**.
 
 That’s important.
@@ -3809,7 +3809,7 @@ The lesson I’ve learned is simple:
 
 **Do not confuse a de-risked company with a de-risked stock.**
 
-POET may be a better company than it was.  
+POET may be a better company than it was.
 But after a 170% move, the **stock is more fragile**, not less, because expectations are now so elevated.
 
 That’s the mistake I’m trying not to repeat here.
@@ -3822,7 +3822,7 @@ So my bear conclusion is straightforward:
 
 **POET is not a fraud story. It’s a pricing story.**
 
-The company improved.  
+The company improved.
 The stock just ran far ahead of what the hard numbers actually prove.
 
 ### Why I’m still bearish on investing here:
@@ -3855,8 +3855,8 @@ That’s my bear case in one sentence.
 
 ## Let me be clear upfront
 
-I’m **not** saying POET is fake.  
-I’m **not** saying the Marvell angle is meaningless.  
+I’m **not** saying POET is fake.
+I’m **not** saying the Marvell angle is meaningless.
 I’m **not** saying the balance sheet didn’t improve.
 
 I’m saying this:
@@ -3904,7 +3904,7 @@ And let’s stress-test it:
 
 And that’s before proven margins, proven recurring demand, proven customer diversity, or proven operating leverage.
 
-So no, this is not just bears being “too backward-looking.”  
+So no, this is not just bears being “too backward-looking.”
 This is a reality check: **the stock is already assuming a lot of success.**
 
 ---
@@ -3922,12 +3922,12 @@ That’s about **+170% in under a month**.
 
 From **7.26 on 2026-04-17** to **15.10 on 2026-04-24** is about **+108% in a week**.
 
-So the key question is not whether commercialization odds improved.  
+So the key question is not whether commercialization odds improved.
 It’s whether **the stock moved even more than those odds improved**.
 
 I think the answer is clearly yes.
 
-That’s a lesson I learned the hard way in similar names:  
+That’s a lesson I learned the hard way in similar names:
 **probability of success can go up while expected return gets worse**, because the market already paid itself for the good news.
 
 That’s exactly where POET looks to me now.
@@ -3967,7 +3967,7 @@ Expenses rose hard too:
 - **SG&A:** **$13.54M**
 - **Total operating expense:** **$34.94M**
 
-So yes, cash buys time.  
+So yes, cash buys time.
 But I’ve made this mistake before: giving too much credit to a company for “fixing the balance sheet,” only to realize later it mostly just bought more time to stay unprofitable.
 
 That’s a real lesson here.
@@ -4036,7 +4036,7 @@ That tells you something important:
 
 **the market already recognized the positives.**
 
-If the setup were truly asymmetric for fresh money, the answer would be BUY.  
+If the setup were truly asymmetric for fresh money, the answer would be BUY.
 Instead, every independent read basically says:
 
 - existing holders can stay
@@ -4083,7 +4083,7 @@ That’s not a crash thesis. That’s a **normal reset**.
 
 The technical report even points out that when POET hit RSI above **81** in **October 2025**, it was followed by a **violent retracement**.
 
-So yes, volume confirms the move is real.  
+So yes, volume confirms the move is real.
 But heavy volume can also mean the trade is now crowded with momentum money. If news flow pauses, there may be a lot more sellers than incremental buyers.
 
 ---
@@ -4092,10 +4092,10 @@ But heavy volume can also mean the trade is now crowded with momentum money. If 
 
 The sentiment sequence was:
 
-1. credibility repair  
-2. structural cleanup  
-3. Marvell excitement  
-4. AI adjacency  
+1. credibility repair
+2. structural cleanup
+3. Marvell excitement
+4. AI adjacency
 5. FOMO
 
 That last stage matters.
@@ -4154,18 +4154,18 @@ So here’s the lesson I actually apply now:
 
 **Do not confuse a de-risked company with a de-risked stock.**
 
-POET may be a de-risked company versus its past.  
+POET may be a de-risked company versus its past.
 But after this move, the stock is **more fragile**, not less, because expectations are now so high.
 
 ---
 
 ## My bottom line
 
-POET is not a “nothing burger.”  
-It’s not a fraud thesis.  
+POET is not a “nothing burger.”
+It’s not a fraud thesis.
 It’s a **pricing problem**.
 
-The company improved.  
+The company improved.
 The stock ran too far ahead of what the hard numbers currently prove.
 
 ### So my bear stance is simple:
@@ -4229,7 +4229,7 @@ Even under generous future cases, it’s still demanding:
 
 And that’s before proven margins, proven recurring demand, proven scale, or proven operating leverage.
 
-So when you say the market is pricing a higher probability of commercialization, I agree.  
+So when you say the market is pricing a higher probability of commercialization, I agree.
 My pushback is: **the stock has already priced a very large amount of eventual success**.
 
 That’s the problem. Not whether the story improved.
@@ -4253,7 +4253,7 @@ Did the business get better? Yes.
 
 Did it get **170% better**? That’s much harder to argue.
 
-This is one of the biggest lessons I’ve learned from similar situations:  
+This is one of the biggest lessons I’ve learned from similar situations:
 **probability of success can go up while expected return goes down**, because the stock moved even more than the fundamentals did.
 
 I’ve made the mistake before of seeing de-risking and telling myself, “I can’t miss this inflection.” That’s often how you end up buying the rerating after the easy upside is gone.
@@ -4302,7 +4302,7 @@ That’s an important distinction. I’ve made the mistake before of giving too 
 
 And there’s another watch item bulls gloss over: **other current liabilities were $135.63M** out of **$143.75M current liabilities**. Without more clarity, I’m not calling this a pristine operating setup.
 
-So yes: **solvency is better**.  
+So yes: **solvency is better**.
 No: **the economics are not proven**.
 
 ---
@@ -4330,7 +4330,7 @@ And the balance sheet still says “very early stage”:
 - **2025 revenue:** **$1.07M**
 - no sign of broad scaled commercial activity
 
-So yes, logo validation helps sentiment.  
+So yes, logo validation helps sentiment.
 But bulls are treating **logo validation** like **financial validation**.
 
 Those are not the same.
@@ -4362,7 +4362,7 @@ It does **not** create:
 - scalable manufacturing
 - a moat
 
-So yes, some discount came out of the stock.  
+So yes, some discount came out of the stock.
 My point is: **that already happened**.
 
 Now the company has to deliver actual numbers. And the actual numbers are still microscopic relative to the valuation.
@@ -4402,7 +4402,7 @@ That’s not some crash scenario. That’s a **normal reset**.
 
 The report even notes that when POET’s RSI got above **81** during the **October 2025 spike**, it was followed by a **violent retracement**.
 
-So when you say “don’t confuse overbought with broken,” fine. I won’t.  
+So when you say “don’t confuse overbought with broken,” fine. I won’t.
 But don’t confuse “strong trend” with “good buy here,” either.
 
 For a speculative, sentiment-driven name, **entry is the investment thesis**.
@@ -4413,10 +4413,10 @@ For a speculative, sentiment-driven name, **entry is the investment thesis**.
 
 The weekly sequence was pretty clear:
 
-1. short-report / PFIC relief  
-2. structural cleanup  
-3. Marvell excitement  
-4. AI optics narrative  
+1. short-report / PFIC relief
+2. structural cleanup
+3. Marvell excitement
+4. AI optics narrative
 5. FOMO
 
 That last step is where I get nervous.
@@ -4473,12 +4473,12 @@ Overcorrecting and buying a “de-risked story” after the stock already repric
 
 That mistake is usually more expensive.
 
-So I’m not calling POET fake. I’m not saying nothing changed.  
+So I’m not calling POET fake. I’m not saying nothing changed.
 I’m applying the lesson that matters more here:
 
 **A de-risked company is not the same thing as a de-risked stock.**
 
-POET may be less risky operationally than it was.  
+POET may be less risky operationally than it was.
 But after this move, the **stock** is more fragile, because expectations are so much higher.
 
 ---
@@ -4540,19 +4540,19 @@ For POET, I agree with the proposed bearish stance and would keep the recommenda
 
 ### Why POET is still a Sell
 
-**1. POET looks better as a company, but not better enough for this price.**  
+**1. POET looks better as a company, but not better enough for this price.**
 The key distinction for POET is that operational credibility has improved faster than commercial proof. The cash position, lower financing risk, and strategic narrative around AI/optical interconnects all matter. But POET is still being valued on what it *might* become, not what it has yet demonstrated in scaled revenue.
 
-**2. Valuation is still the biggest problem for POET.**  
+**2. Valuation is still the biggest problem for POET.**
 Using the figures provided, POET is carrying an enterprise value around $2.0B against only about $1.07M of trailing revenue. That is an extremely aggressive multiple for a company still in the early commercialization phase. Even strong speculative growth names need more evidence than POET has shown so far.
 
-**3. POET’s commercialization evidence remains early-stage.**  
+**3. POET’s commercialization evidence remains early-stage.**
 The revenue improvement is real, but still tiny in absolute terms. Receivables near $208.9K and limited proof of repeatable, production-scale orders suggest POET is not yet at the stage where current valuation can be comfortably justified. “Better than before” is not the same as “proven.”
 
-**4. POET is still fundamentally lossmaking and has diluted heavily.**  
+**4. POET is still fundamentally lossmaking and has diluted heavily.**
 The operating cash burn and large share count expansion matter. Yes, POET now has a much stronger balance sheet, but that does not erase the fact that current shareholders have already paid for the story through dilution. Strong cash buys time; it does not automatically create shareholder value at any price.
 
-**5. Technically, POET looks overextended.**  
+**5. Technically, POET looks overextended.**
 The setup described for POET is classic late-momentum risk:
 - RSI around 81
 - far above short-term averages
@@ -5117,12 +5117,12 @@ That, to me, is the most balanced and sustainable risk decision here.
 ### Portfolio Manager
 1. **Rating**: **Sell** for **POET**
 
-2. **Executive Summary**:  
+2. **Executive Summary**:
 For **POET**, I recommend exiting the core position now and not initiating any new long exposure at current levels. If we already own **POET**, use current strength and liquidity to sell **75%–100%** of the position immediately; only a **de minimis tracking position** is acceptable if there is a mandate-specific reason to preserve optionality, and that residual should be capped at roughly **10%–25% of the original size** or a very small portfolio weight. Do **not** short **POET** aggressively, because the stock remains vulnerable to squeeze behavior.
 
 Key risk levels for **POET** are clear from the debate: a close below **12.77–12.40** would confirm a momentum break and argues for exiting any remaining residual; a loss of **10.44–10.25** would invalidate the case for keeping even a token position. On the upside, even if **POET** pushes above **15.50** or briefly squeezes toward **16.3–17.6**, that is not a reason to chase. Time horizon: act **now**, then reassess only after either a **material valuation reset** or **multiple quarters of real commercial proof**.
 
-3. **Investment Thesis**:  
+3. **Investment Thesis**:
 **POET** is a better company than it was a month ago, but **POET** is not a better stock at this price. That is the core conclusion from the debate, and it is why the final decision stays at **Sell**.
 
 The neutral analyst made the strongest case for why **POET** is not a fraud-like spike. The company has clearly improved: **POET** now has about **$313.4M** in cash and short-term investments against only **$7.07M** of debt, the PFIC/governance overhang has eased, the planned U.S. HQ shift should improve investability, and the Marvell-related order narrative gives **POET** more commercial credibility than it had before. The technical breakout is also real: price is above the 10 EMA, 50 SMA, and 200 SMA, MACD is strong, and volume exploded from roughly **7–10M** shares earlier in April to **45.1M, 59.1M, 84.2M, 45.8M, and 77.6M** shares on recent sessions. So the rerating in **POET** is not imaginary.
@@ -5141,20 +5141,20 @@ Fifth, there are still unresolved quality concerns that argue for caution, not p
 
 So the debate synthesis is straightforward:
 
-- The **neutral** analyst is right that **POET** has improved and the rerating is real.  
-- The **aggressive** analyst is right that current price action looks like a liquidity event worth monetizing.  
+- The **neutral** analyst is right that **POET** has improved and the rerating is real.
+- The **aggressive** analyst is right that current price action looks like a liquidity event worth monetizing.
 - The **conservative** analyst is right that, for a capital-preservation mandate, waiting for a cleaner breakdown is poor risk management.
 
 That combination leads to a clear portfolio decision: **Sell POET**.
 
 **Implementation for POET**:
-- **Already long POET**: sell the core position now into strength.  
-- **Need optionality in POET**: keep only a tiny speculative remainder, not a real portfolio weight.  
-- **Not in POET**: do not buy here.  
+- **Already long POET**: sell the core position now into strength.
+- **Need optionality in POET**: keep only a tiny speculative remainder, not a real portfolio weight.
+- **Not in POET**: do not buy here.
 - **Considering shorting POET**: avoid it; squeeze risk remains high.
 
-I would only revisit a more constructive stance on **POET** if one of two things happens:  
-1. **POET** delivers several quarters of real multi-million-dollar revenue, stronger receivables, better backlog/order visibility, and clearer recurring customer demand; or  
+I would only revisit a more constructive stance on **POET** if one of two things happens:
+1. **POET** delivers several quarters of real multi-million-dollar revenue, stronger receivables, better backlog/order visibility, and clearer recurring customer demand; or
 2. **POET** undergoes a substantial price reset that materially improves the risk/reward.
 
 Bottom line: **POET** is a **Sell** because the stock has run far ahead of the evidence. The company may be improving, but the market has already priced in too much future success for us to keep meaningful exposure here.
