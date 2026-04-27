@@ -125,8 +125,8 @@ class BatchReportSettingsTests(unittest.TestCase):
         self.assertEqual(settings.analysis_date, "2026-04-21")
         self.assertEqual(settings.analysts, ("market", "social", "news", "fundamentals"))
         self.assertEqual(settings.llm_provider, "openai")
-        self.assertEqual(settings.quick_think_llm, "gpt-5.4")
-        self.assertEqual(settings.deep_think_llm, "gpt-5.4")
+        self.assertEqual(settings.quick_think_llm, "gpt-5.5")
+        self.assertEqual(settings.deep_think_llm, "gpt-5.5")
         self.assertEqual(settings.reasoning_effort, "high")
         self.assertEqual(settings.run_started_at, FIXED_NOW)
 
